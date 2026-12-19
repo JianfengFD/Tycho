@@ -19,7 +19,7 @@ Use a virtual environment. Read `AGENT.md`, `INSTRUMENT.md`, `RULES.md`, `formal
 
 ## 2. Get access as one team
 
-If you already have an organizer-issued token, go straight to step 3. Otherwise, once open enrollment is enabled, have one coordinator follow [TOKENS.md](TOKENS.md) from the **repository root** (one directory above the extracted kit). If registration is closed, request access from the organizers. The self-service command is:
+**Self-service registration is open.** If you already have an organizer-issued token, go straight to step 3. Otherwise, have one coordinator follow [TOKENS.md](TOKENS.md) from the **repository root** (one directory above the extracted kit). No server login is needed. Run:
 
 ```sh
 python3 request_tokens.py --count 3
