@@ -6,6 +6,8 @@
 
 The archive includes Python clients, a candidate simulator, two fully disclosed offline worlds, an agent checklist, observation commands, the JSON expression language, a scoring specification and local file checks. No team credentials are included. Use the current kit for **https://150.109.42.14/tycho3/** only. The network identifier is `digital-tycho-pool3`.
 
+**Reproduce Figure 2:** [One year of Earth and Moon orbits against JPL DE440s](validation/README.md). This standalone check includes the integration and plotting scripts, daily residuals and a reference plot. It runs locally without a team token and does not open a draw.
+
 ## 1. Practise before you draw
 
 Download this repository via **Code → Download ZIP**, then unpack the entrant ZIP inside it. From the extracted entrant folder with Python 3.10+ (Windows: `py -3`), run:

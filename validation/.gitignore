@@ -1,0 +1,6 @@
+/.venv/
+/*.bsp
+__pycache__/
+/solar_accuracy.csv
+/solar_accuracy.json
+/solar_accuracy.pdf

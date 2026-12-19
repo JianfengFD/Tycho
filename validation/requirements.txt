@@ -1,0 +1,5 @@
+numpy==1.26.4
+jplephem==2.22
+matplotlib==3.8.4
+rebound==4.6.0
+reboundx==4.6.2
