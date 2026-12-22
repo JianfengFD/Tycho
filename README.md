@@ -8,6 +8,21 @@ The archive includes Python clients, a candidate simulator, two fully disclosed 
 
 **Reproduce Figure 2:** [One year of Earth and Moon orbits against JPL DE440s](validation/README.md). This standalone check includes the integration and plotting scripts, daily residuals and a reference plot. It runs locally without a team token and does not open a draw.
 
+## Try the virtual telescope
+
+[**Open the observatory →**](https://150.109.42.14/Tycho_GUI) · Public world G · No account, token or installation
+
+**Can two observers disagree about an eclipse?** Select **Eclipse · Site A**, then **Same time · Site B**. Both exposures below were taken at model day **532.625**. The Moon covers part of the Sun at A but not at B. Moving the observer changes the apparent direction of the nearby Moon much more than that of the distant Sun. The different zoom settings change the image scale, not whether the discs overlap.
+
+| Site A · 70° E, 25° N · 96× | Site B · 121.5° E, 31.3° N · 64× |
+|:---:|:---:|
+| [![Moon partly covering the Sun at site A](assets/tycho-site-a.png)](https://150.109.42.14/Tycho_GUI) | [![Sun and Moon separated at site B](assets/tycho-site-b.png)](https://150.109.42.14/Tycho_GUI) |
+| Azimuth 150.8598° · Elevation 19.6026° | Azimuth 194.204° · Elevation 19.692° |
+
+Drag the telescope to aim, scroll to zoom (1–1000×), or enter the time, location and pointing directly. **Point at…** tracks a body as you step through time. **PNG** downloads the unlabeled 512 × 512 image; **Command** saves the matching JSON settings.
+
+The globe, orbit map and targeting menu are teaching aids in this **unscored, ten-year demonstration**. G is separate from the two offline practice worlds in the current kit. The demo runs in your browser, does not open a draw, and gives no access to hidden systems. In a scored observation you get only your command and the image.
+
 ## 1. Practise before you draw
 
 Download this repository via **Code → Download ZIP**, then unpack the entrant ZIP inside it. From the extracted entrant folder with Python 3.10+ (Windows: `py -3`), run:
