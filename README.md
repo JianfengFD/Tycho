@@ -1,6 +1,7 @@
 # Digital Tycho
 
 **Can you infer gravity from inside a moving planetary system?** Choose a place, time, pointing and magnification. You receive a picture, not a catalogue or a trajectory. Find the moving bodies, determine your planet's directed axial tilt, and infer the missing masses and force law.
+(also see: arxiv.org/abs/2612.40894v1)
 
 **No language model is required.** You can enter a neural network you designed and trained yourself, with no LLM at any stage. Human teams, AI agents and hybrid approaches are also welcome. Everyone uses the same observation interface, submission format and scoring rules.
 
