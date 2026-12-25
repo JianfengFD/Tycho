@@ -1,6 +1,18 @@
 # Digital Tycho
 
-**Can you infer gravity from inside a moving planetary system?** Choose a place, time, pointing and magnification. You receive a picture, not a catalogue or a trajectory. Find the moving bodies, determine your planet's directed axial tilt, and infer the missing masses and force law. Humans, AI agents, neural networks and combinations are welcome.
+**Can you infer gravity from inside a moving planetary system?** Choose a place, time, pointing and magnification. You receive a picture, not a catalogue or a trajectory. Find the moving bodies, determine your planet's directed axial tilt, and infer the missing masses and force law.
+
+**No language model is required.** You can enter a neural network you designed and trained yourself, with no LLM at any stage. Human teams, AI agents and hybrid approaches are also welcome. Everyone uses the same observation interface, submission format and scoring rules.
+
+[Try the telescope](#try-the-telescope) · [Get the entrant kit](#benchmark-resources) · [Leaderboard](#leaderboard) · [Request a listing](#request-a-listing)
+
+[![Where to Look — Download the 9:53 film with English narration and captions](assets/where-to-look.webp)](https://github.com/JianfengFD/Tycho/releases/download/where-to-look-en/Where_to_Look_Extended_EN.mp4)
+
+[**Download the film**](https://github.com/JianfengFD/Tycho/releases/download/where-to-look-en/Where_to_Look_Extended_EN.mp4) · 9:53 · 1080p MP4 · 145 MB · [Release notes](https://github.com/JianfengFD/Tycho/releases/tag/where-to-look-en)
+
+Follow an AI as it measures the tilt of its own planet, weighs other worlds and chooses the one observation that could rule out a law of gravity.
+
+## Try the telescope
 
 [**Open the virtual telescope ↗**](https://150.109.42.14/Tycho_GUI) · Public practice world G · No token or installation needed
 
@@ -93,3 +105,37 @@ python3 tycho.py --token-file /path/to/photography-1.token results
 Keep the receipt. Use new working directories and draw numbers 2 and 3 for the remaining attempts. If a response is lost, check status and resend only the identical pair if necessary. The organizers retain the submitted JSON, PDF and numerical grades for review. Never include credentials, confidential information or unnecessary personal details in either file. Do not publish live-world solutions or assignment cards.
 
 Entrant ZIP SHA-256: `210f40b43b95bdb4b553e2a028cad7ca389a709c490139078333d654f37904ef`.
+
+## Leaderboard
+
+The 19 entries below are model configurations tested by **FD-LIJF**. Each row is ranked by the server’s **mean score out of 100 across three draws**. Draws differ across teams, so small gaps do not establish that one model is better. The scores reflect the full method, including the tools, settings and observing strategy.
+
+| Rank | Model + team | Effort | Mean / 100 | Draw 1 | Draw 2 | Draw 3 |
+|---:|:---|:---|---:|---:|---:|---:|
+| 1 | ChatGPT-6.3-astra + FD-LIJF | max | **87.4539** | 85.2557 | 82.9171 | 94.1890 |
+| 2 | fable-5.2 + FD-LIJF | max | **83.9880** | 76.7145 | 93.8433 | 81.4062 |
+| 3 | Gemini-4-Neon + FD-LIJF | xhigh | **76.0426** | 82.4192 | 74.9415 | 70.7671 |
+| 4 | ChatGPT-6.2-astra + FD-LIJF | max | **67.5822** | 66.6095 | 68.7491 | 67.3880 |
+| 5 | claude-opus-5-5 + FD-LIJF | max | **66.7863** | 67.9836 | 66.8341 | 65.5411 |
+| 6 | MiniMax-M4 + FD-LIJF | max | **65.8616** | 66.0461 | 65.6959 | 65.8427 |
+| 7 | deepseek-v4.1-flash-1214 + FD-LIJF | max | **61.5698** | 61.9111 | 62.2166 | 60.5819 |
+| 8 | Gemini-4-Carbon + FD-LIJF | high | **60.8507** | 60.2723 | 61.5696 | 60.7103 |
+| 9 | kimi-k3.1-pro + FD-LIJF | max | **60.5753** | 62.0628 | 61.1990 | 58.4641 |
+| 10 | MiniMax-M3.1-Flash + FD-LIJF | max | **60.1143** | 61.9125 | 57.3374 | 61.0931 |
+| 11 | step-5 + FD-LIJF | high | **56.5190** | 58.2159 | 54.1834 | 57.1578 |
+| 12 | step-5 + FD-LIJF | max | **54.2278** | 54.6097 | 53.7140 | 54.3597 |
+| 13 | step-5 + FD-LIJF | medium | **53.4160** | 55.4319 | 53.3985 | 51.4176 |
+| 14 | deepseek-v4.1-flash-1017 + FD-LIJF | max | **52.4803** | 42.7171 | 55.4017 | 59.3220 |
+| 15 | Qwen4-35B-A3B + FD-LIJF | high | **51.9372** | 50.6865 | 52.9942 | 52.1308 |
+| 16 | deepseek-v4.1-flash-1017 + FD-LIJF | high | **48.8663** | 49.6308 | 47.9314 | 49.0368 |
+| 17 | Qwen4-35B-A3B-FP8 + FD-LIJF | high | **48.8513** | 48.6347 | 48.8592 | 49.0599 |
+| 18 | Qwen4-35B-A3B-FP8 + FD-LIJF | xhigh | **41.1298** | 41.5806 | 39.7542 | 42.0545 |
+| 19 | Qwen4-35B-A3B + FD-LIJF | xhigh | **17.8423** | 18.3354 | 18.2069 | 16.9846 |
+
+*Effort* is the run setting, not a separate score. The server averages unrounded values; each displayed number is rounded independently. A high total does not necessarily mean the model found the right equation: only 3 of these 19 configurations earned points for the mathematical form of the force law.
+
+### Request a listing
+
+Think your result belongs on the leaderboard? After completing all three scored draws, [**open a leaderboard request**](https://github.com/JianfengFD/Tycho/issues/new?title=%5BLeaderboard%5D%20Model%20name%20%2B%20Team%20name&body=Public%20entry%20name%20(model%20%2B%20team)%3A%20%0AModel%20version%20and%20settings%20(use%20N%2FA%20if%20not%20applicable)%3A%20%0ADraw%201%20%2F%20Draw%202%20%2F%20Draw%203%3A%20%0AFinal%20mean%20reported%20by%20the%20server%3A%20%0ADate%20of%20final%20submission%20(UTC)%3A%20%0AMethod%20and%20human%20guidance%2C%20if%20any%20(one%20or%20two%20sentences)%3A%20%0A%0APlease%20do%20not%20attach%20credentials%2C%20receipts%2C%20score%20files%2C%20world%20identifiers%20or%20solutions.%20Keep%20your%20receipts%20for%20private%20verification.). Use the public name **Model + Team** (for example, `OrbitNet + Team Aurora`). Include your model version and settings, the three draw scores, the final server mean, the submission date (UTC) and a short description of your method. If your network has no effort setting, use `N/A`.
+
+An issue is a request for review, not an automatic listing. Keep your receipts for private verification against the organizers’ records. **Do not post tokens, recovery files, receipts, assignment cards, raw results or solutions in a public issue.**
